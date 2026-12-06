@@ -1,0 +1,30 @@
+CREATE TABLE "leads" (
+	"id" uuid PRIMARY KEY DEFAULT gen_random_uuid() NOT NULL,
+	"created_at" timestamp with time zone DEFAULT now() NOT NULL,
+	"locale" text NOT NULL,
+	"postcode" text NOT NULL,
+	"house_number" text NOT NULL,
+	"street" text,
+	"city" text,
+	"property_type" text NOT NULL,
+	"units" integer,
+	"year_built" integer,
+	"rental_status" text NOT NULL,
+	"sector" text,
+	"monthly_rent" integer,
+	"timeline" text,
+	"name" text NOT NULL,
+	"email" text NOT NULL,
+	"phone" text NOT NULL,
+	"role" text NOT NULL,
+	"message" text,
+	"consent" boolean NOT NULL,
+	"ip_hash" text NOT NULL,
+	"utm_source" text,
+	"utm_medium" text,
+	"utm_campaign" text,
+	"utm_term" text,
+	"utm_content" text
+);
+--> statement-breakpoint
+CREATE INDEX "leads_ip_hash_created_at_idx" ON "leads" USING btree ("ip_hash","created_at");
