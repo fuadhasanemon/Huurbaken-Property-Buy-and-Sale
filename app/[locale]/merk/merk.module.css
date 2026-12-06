@@ -1,0 +1,11 @@
+/* Brand-page-only components (were an inline <style> block in design/merk.html). */
+.sw { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 1rem; margin-top: 2rem; }
+.sw > div { border: 1px solid var(--lijn); border-radius: var(--r-m); overflow: hidden; background: var(--wit); }
+.sw i { display: block; height: 110px; }
+.sw p { margin: 0; padding: .85rem 1rem; font-size: var(--t-sm); }
+.sw b { display: block; font-family: var(--f-display); font-size: var(--t-base); }
+.logos { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 1rem; margin-top: 2rem; }
+.logos > div { border-radius: var(--r-m); padding: 2.5rem; display: grid; place-items: center; min-height: 180px; border: 1px solid var(--lijn); }
+.spec { border-top: 1px solid var(--lijn); padding: 1.5rem 0; display: grid; grid-template-columns: 220px 1fr; gap: 1.5rem; align-items: baseline; }
+.spec small { color: var(--steen); font-size: var(--t-sm); }
+@media (max-width: 700px) { .logos { grid-template-columns: 1fr; } .spec { grid-template-columns: 1fr; } }
