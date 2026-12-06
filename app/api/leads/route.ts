@@ -4,7 +4,7 @@ import type { Locale } from "@/i18n/routing";
 import { fieldErrors, HONEYPOT_FIELD, leadSchema } from "@/lib/lead-schema";
 import { getLeadStore, RATE_LIMIT_MAX, RATE_LIMIT_WINDOW_MS } from "@/lib/lead-store";
 import { clientIp, hashIp } from "@/lib/ip-hash";
-import { notifyNewLead } from "@/lib/notify";
+import { emailConfigured, notifyNewLead } from "@/lib/notify";
 import nl from "@/messages/nl.json";
 import en from "@/messages/en.json";
 
@@ -57,7 +57,14 @@ export async function POST(req: Request) {
   try {
     const since = new Date(Date.now() - RATE_LIMIT_WINDOW_MS);
     if ((await store.recentCount(ipHash, since)) >= RATE_LIMIT_MAX) return fail("rate_limited");
+  } catch (err) {
+    // Database unreachable: don't block the lead, email can still deliver it.
+    console.error("[leads] rate-limit check failed", err);
+  }
 
+  // 4. Deliver: save to the database and/or email. Success when at least one channel took it.
+  let saved = false;
+  try {
     await store.insert({
       locale: lead.locale,
       postcode: lead.pc,
@@ -84,12 +91,21 @@ export async function POST(req: Request) {
       utmTerm: lead.utm_term,
       utmContent: lead.utm_content,
     });
+    saved = store.persistent;
   } catch (err) {
     console.error("[leads] save failed", err);
-    return fail("server");
   }
 
-  after(() => notifyNewLead(lead));
+  const testMode = process.env.LEADS_STORE === "memory" && !process.env.VERCEL;
+  if (saved) {
+    // Stored safely: send the email after the response so the user isn't kept waiting.
+    after(() => notifyNewLead(lead));
+  } else if (!testMode) {
+    // Not stored: the email is the only copy, so wait for it and fail loudly if it didn't go.
+    if (!emailConfigured()) console.error("[leads] no DATABASE_URL and no RESEND_API_KEY/LEAD_NOTIFY_EMAIL: lead not delivered");
+    const sent = await notifyNewLead(lead);
+    if (!sent) return fail("server");
+  }
 
   const redirectTo = getPathname({ locale: lead.locale, href: "/bedankt" });
   if (wantsJson) return NextResponse.json({ ok: true, redirect: redirectTo }, { status: 201 });
