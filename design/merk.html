@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merk en huisstijl | Huurbaken</title>
+<meta name="description" content="Huurbaken koopt verhuurde woningen en panden rechtstreeks van eigenaren. De huurder blijft. Vrijblijvend bod binnen vijf werkdagen.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-title="brand.title">
+<div data-header></div>
+<style>
+  .sw { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:1rem; margin-top:2rem }
+  .sw div { border:1px solid var(--lijn); border-radius:var(--r-m); overflow:hidden; background:var(--wit) }
+  .sw i { display:block; height:110px }
+  .sw p { margin:0; padding:.85rem 1rem; font-size:var(--t-sm) }
+  .sw b { display:block; font-family:var(--f-display); font-size:var(--t-base) }
+  .logos { display:grid; grid-template-columns:2fr 1fr 1fr; gap:1rem; margin-top:2rem }
+  .logos > div { border-radius:var(--r-m); padding:2.5rem; display:grid; place-items:center; min-height:180px; border:1px solid var(--lijn) }
+  .spec { border-top:1px solid var(--lijn); padding:1.5rem 0; display:grid; grid-template-columns:220px 1fr; gap:1.5rem; align-items:baseline }
+  .spec small { color:var(--steen); font-size:var(--t-sm) }
+  @media (max-width:700px){ .logos{grid-template-columns:1fr} .spec{grid-template-columns:1fr} }
+</style>
+<main id="main">
+  <section class="page-head">
+    <div class="wrap">
+      <h1>Huurbaken brand</h1>
+      <p class="lead">A canal-house gable with one lit window. <em>Huur</em> is rent, <em>baken</em> is a beacon: a fixed point an owner can steer towards when selling a rented home.</p>
+    </div>
+  </section>
+
+  <section class="section white">
+    <div class="wrap">
+      <h2>Logo</h2>
+      <p class="muted">The wordmark is set in Bricolage Grotesque Bold at 88% width and converted to outlines. Keep clear space equal to the window's width on every side. Minimum size: 96 px wide for the full logo, 16 px for the mark.</p>
+      <div class="logos">
+        <div style="background:var(--kalk)"><img src="assets/logo.svg" alt="Huurbaken logo on light background" style="width:100%;max-width:340px"></div>
+        <div style="background:var(--gracht)"><img src="assets/logo-inverse.svg" alt="Huurbaken logo, inverse" style="width:100%;max-width:200px"></div>
+        <div style="background:var(--wit)"><img src="assets/favicon.svg" alt="Huurbaken favicon" width="96" height="96"></div>
+      </div>
+      <p class="small muted" style="margin-top:1rem">Files: assets/logo.svg, assets/logo-inverse.svg, assets/logo-mark.svg, assets/favicon.svg, assets/favicon.ico, assets/apple-touch-icon.png</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>Colour</h2>
+      <p class="muted">Canal green carries the brand. Beacon yellow is used for one thing only: the action we want an owner to take, and the lit window. Never set yellow text on a light background.</p>
+      <div class="sw">
+        <div><i style="background:#0F3B3A"></i><p><b>Gracht</b>#0F3B3A<br>Primary, dark sections</p></div>
+        <div><i style="background:#F2B705"></i><p><b>Baken</b>#F2B705<br>Calls to action only</p></div>
+        <div><i style="background:#EEF1EC"></i><p><b>Kalk</b>#EEF1EC<br>Page background</p></div>
+        <div><i style="background:#13211F"></i><p><b>Inkt</b>#13211F<br>Body text, footer</p></div>
+        <div><i style="background:#5E706B"></i><p><b>Steen</b>#5E706B<br>Secondary text</p></div>
+        <div><i style="background:#C9D6D1"></i><p><b>Lijn</b>#C9D6D1<br>Borders, rules</p></div>
+      </div>
+      <p class="small muted" style="margin-top:1.25rem">Contrast: Inkt on Kalk 14.6:1. Kalk on Gracht 10.8:1. Inkt on Baken 9.1:1. Steen on Kalk 4.6:1. All meet WCAG AA.</p>
+    </div>
+  </section>
+
+  <section class="section white">
+    <div class="wrap">
+      <h2>Type</h2>
+      <div class="spec"><small>Display: Bricolage Grotesque, 700, width 88</small><span style="font:700 clamp(2rem,5vw,3.5rem)/1.05 var(--f-display);font-variation-settings:'wdth' 88;letter-spacing:-.02em">We buy your rented home.</span></div>
+      <div class="spec"><small>Heading 3: Bricolage Grotesque, 700</small><span style="font:700 var(--t-md)/1.2 var(--f-display)">A sale does not end a lease</span></div>
+      <div class="spec"><small>Body: Public Sans, 400, 18/29</small><p style="margin:0">Huurbaken buys homes and whole buildings with tenants in place, directly from the owner. No estate agent and no viewings in your tenants' living room.</p></div>
+      <div class="spec"><small>Interface: Public Sans, 600, 15</small><span><button class="btn btn-primary">Request an offer</button> &nbsp; <button class="btn btn-dark">Next step</button> &nbsp; <button class="btn btn-ghost">Back</button></span></div>
+      <p class="small muted" style="margin-top:1rem">Both families are open source (SIL OFL) and served from Google Fonts. Scale ratio 1.25 on an 18 px base.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split">
+      <h2>Voice</h2>
+      <ul class="rows">
+        <li><h3>Plain</h3><p>Write like a buyer on the phone: short sentences, real numbers, no jargon unless the owner uses it.</p></li>
+        <li><h3>Calm</h3><p>Owners are often tired or grieving. No urgency tricks, no countdowns, no exclamation marks.</p></li>
+        <li><h3>Specific</h3><p>Say when something happens and who does it. "Within one working day, your buyer calls you."</p></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<div data-footer></div>
+<script src="assets/site.js"></script>
+</body>
+</html>

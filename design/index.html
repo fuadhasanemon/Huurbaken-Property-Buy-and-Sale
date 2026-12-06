@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Huurbaken | Wij kopen uw verhuurde woning</title>
+<meta name="description" content="Huurbaken koopt verhuurde woningen en panden rechtstreeks van eigenaren. De huurder blijft. Vrijblijvend bod binnen vijf werkdagen.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-title="home.title">
+<div data-header></div>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 data-i18n="home.h1"></h1>
+        <p class="lead" data-i18n="home.lead"></p>
+        <ul class="trust">
+          <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="9" fill="#0F3B3A"/><path d="M5 9.2l2.6 2.6L13 6.4" stroke="#F2B705" stroke-width="2" fill="none"/></svg><span data-i18n="home.t1"></span></li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="9" fill="#0F3B3A"/><path d="M5 9.2l2.6 2.6L13 6.4" stroke="#F2B705" stroke-width="2" fill="none"/></svg><span data-i18n="home.t2"></span></li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="9" fill="#0F3B3A"/><path d="M5 9.2l2.6 2.6L13 6.4" stroke="#F2B705" stroke-width="2" fill="none"/></svg><span data-i18n="home.t3"></span></li>
+        </ul>
+      </div>
+      <form class="quick" id="quick" action="verkopen.html" method="get" novalidate>
+        <h2 data-i18n="quick.h"></h2>
+        <p data-i18n="quick.p"></p>
+        <div class="form-row">
+          <div class="field">
+            <label for="q-pc" data-i18n="quick.pc"></label>
+            <input id="q-pc" name="pc" type="text" inputmode="text" autocomplete="postal-code" placeholder="1015 AB" required>
+            <span class="err" data-i18n="quick.err" hidden></span>
+          </div>
+          <div class="field">
+            <label for="q-nr" data-i18n="quick.nr"></label>
+            <input id="q-nr" name="nr" type="text" inputmode="numeric" placeholder="12" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="q-type" data-i18n="quick.type"></label>
+          <select id="q-type" name="type">
+            <option value="" data-i18n="quick.opt0"></option>
+            <option value="apartment" data-i18n="quick.opt1"></option>
+            <option value="house" data-i18n="quick.opt2"></option>
+            <option value="building" data-i18n="quick.opt3"></option>
+            <option value="mixed" data-i18n="quick.opt4"></option>
+          </select>
+        </div>
+        <button class="btn btn-primary btn-lg btn-block" type="submit" data-i18n="quick.btn"></button>
+        <p class="privacy-note" data-i18n="quick.note"></p>
+      </form>
+    </div>
+    <svg class="skyline" viewBox="0 0 1200 230" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+<defs><radialGradient id="hbGlow"><stop offset="0" stop-color="#F2B705" stop-opacity=".55"/><stop offset="1" stop-color="#F2B705" stop-opacity="0"/></radialGradient></defs>
+<path d="M2.0 230.0 L2.0 112.0 L18.3 112.0 L18.3 100.0 L34.6 100.0 L34.6 88.0 L50.9 88.0 L50.9 70.0 L67.1 70.0 L67.1 88.0 L83.4 88.0 L83.4 100.0 L99.7 100.0 L99.7 112.0 L116.0 112.0 L116.0 230.0Z" fill="#0F3B3A"/>
+<rect class="win" x="32.0" y="124" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="70.0" y="124" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="53.0" y="86" width="12" height="14" rx="6" opacity=".9"/>
+<path d="M49.0 230V200a10 10 0 0 1 20 0V230Z" fill="#EEF1EC" opacity=".25"/>
+<path d="M120.0 230V94C120.0 74 149.9 70 163.5 58Q188.0 46 212.5 58C226.1 70 256.0 74 256.0 94V230Z" fill="#1C5553"/>
+<rect class="win" x="146.0" y="106" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="180.0" y="106" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="214.0" y="106" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="146.0" y="140" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="180.0" y="140" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="214.0" y="140" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="182.0" y="68" width="12" height="14" rx="6" opacity=".9"/>
+<path d="M178.0 230V200a10 10 0 0 1 20 0V230Z" fill="#EEF1EC" opacity=".25"/>
+<path d="M260.0 230V82Q283.6 82 293.6 60V48Q320.0 34 346.4 48V60Q356.4 82 380.0 82V230Z" fill="#174A48"/>
+<rect class="win" x="292.0" y="94" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="332.0" y="94" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="292.0" y="128" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="332.0" y="128" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="314.0" y="56" width="12" height="14" rx="6" opacity=".9"/>
+<path d="M310.0 230V200a10 10 0 0 1 20 0V230Z" fill="#EEF1EC" opacity=".25"/>
+<path d="M384.0 230V106L457.0 60L530.0 106V230Z" fill="#22605D"/>
+<rect class="win" x="412.5" y="118" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="449.0" y="118" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="485.5" y="118" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="412.5" y="152" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="449.0" y="152" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="485.5" y="152" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="451.0" y="80" width="12" height="14" rx="6" opacity=".9"/>
+<path d="M447.0 230V200a10 10 0 0 1 20 0V230Z" fill="#EEF1EC" opacity=".25"/>
+<path d="M534.0 230.0 L534.0 72.0 L552.3 72.0 L552.3 60.0 L570.6 60.0 L570.6 48.0 L588.9 48.0 L588.9 30.0 L607.1 30.0 L607.1 48.0 L625.4 48.0 L625.4 60.0 L643.7 60.0 L643.7 72.0 L662.0 72.0 L662.0 230.0Z" fill="#0F3B3A"/>
+<rect class="win" x="558.0" y="84" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="590.0" y="84" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="622.0" y="84" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="558.0" y="118" width="16" height="22" rx="2" opacity=".9"/>
+<circle class="glow" cx="598.0" cy="129.0" r="38" fill="url(#hbGlow)"/>
+<rect class="win mine" x="590.0" y="118" width="16" height="22" rx="2"/>
+<rect class="win" x="622.0" y="118" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="558.0" y="152" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="590.0" y="152" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="622.0" y="152" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="592.0" y="46" width="12" height="14" rx="6" opacity=".9"/>
+<path d="M588.0 230V200a10 10 0 0 1 20 0V230Z" fill="#EEF1EC" opacity=".25"/>
+<path d="M666.0 230V100C666.0 80 691.5 76 703.1 64Q724.0 52 744.9 64C756.5 76 782.0 80 782.0 100V230Z" fill="#1C5553"/>
+<rect class="win" x="696.7" y="112" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="735.3" y="112" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="696.7" y="146" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="735.3" y="146" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="718.0" y="74" width="12" height="14" rx="6" opacity=".9"/>
+<path d="M714.0 230V200a10 10 0 0 1 20 0V230Z" fill="#EEF1EC" opacity=".25"/>
+<path d="M786.0 230.0 L786.0 88.0 L806.3 88.0 L806.3 76.0 L826.6 76.0 L826.6 64.0 L846.9 64.0 L846.9 46.0 L867.1 46.0 L867.1 64.0 L887.4 64.0 L887.4 76.0 L907.7 76.0 L907.7 88.0 L928.0 88.0 L928.0 230.0Z" fill="#174A48"/>
+<rect class="win" x="813.5" y="100" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="849.0" y="100" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="884.5" y="100" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="813.5" y="134" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="849.0" y="134" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="884.5" y="134" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="851.0" y="62" width="12" height="14" rx="6" opacity=".9"/>
+<path d="M847.0 230V200a10 10 0 0 1 20 0V230Z" fill="#EEF1EC" opacity=".25"/>
+<path d="M932.0 230V114Q956.7 114 966.7 92V80Q994.0 66 1021.3 80V92Q1031.3 114 1056.0 114V230Z" fill="#13211F"/>
+<rect class="win" x="965.3" y="126" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="1006.7" y="126" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="988.0" y="88" width="12" height="14" rx="6" opacity=".9"/>
+<path d="M984.0 230V200a10 10 0 0 1 20 0V230Z" fill="#EEF1EC" opacity=".25"/>
+<path d="M1060.0 230V98L1129.0 52L1198.0 98V230Z" fill="#22605D"/>
+<rect class="win" x="1086.5" y="110" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="1121.0" y="110" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="1155.5" y="110" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="1086.5" y="144" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="1121.0" y="144" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="1155.5" y="144" width="16" height="22" rx="2" opacity=".9"/>
+<rect class="win" x="1123.0" y="72" width="12" height="14" rx="6" opacity=".9"/>
+<path d="M1119.0 230V200a10 10 0 0 1 20 0V230Z" fill="#EEF1EC" opacity=".25"/>
+<rect x="0" y="228" width="1200" height="2" fill="#13211F"/>
+</svg>
+  </section>
+
+  <section class="section white">
+    <div class="wrap split">
+      <div>
+        <h2 data-i18n="sit.h"></h2>
+        <p class="muted" data-i18n="sit.p"></p>
+      </div>
+      <ul class="rows">
+        <li><h3 data-i18n="sit.1h"></h3><p data-i18n="sit.1p"></p></li>
+        <li><h3 data-i18n="sit.2h"></h3><p data-i18n="sit.2p"></p></li>
+        <li><h3 data-i18n="sit.3h"></h3><p data-i18n="sit.3p"></p></li>
+        <li><h3 data-i18n="sit.4h"></h3><p data-i18n="sit.4p"></p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section dark" id="werkwijze">
+    <div class="wrap">
+      <h2 data-i18n="steps.h"></h2>
+      <p class="muted" data-i18n="steps.p"></p>
+      <ol class="steps">
+        <li><span class="when" data-i18n="steps.1w"></span><h3 data-i18n="steps.1h"></h3><p data-i18n="steps.1p"></p></li>
+        <li><span class="when" data-i18n="steps.2w"></span><h3 data-i18n="steps.2h"></h3><p data-i18n="steps.2p"></p></li>
+        <li><span class="when" data-i18n="steps.3w"></span><h3 data-i18n="steps.3h"></h3><p data-i18n="steps.3p"></p></li>
+        <li><span class="when" data-i18n="steps.4w"></span><h3 data-i18n="steps.4h"></h3><p data-i18n="steps.4p"></p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2 data-i18n="cmp.h" style="max-width:18ch"></h2>
+      <div class="table-scroll">
+        <table class="compare">
+          <thead><tr><td></td><th class="us" scope="col" data-i18n="cmp.us"></th><th scope="col" data-i18n="cmp.agent"></th><th scope="col" data-i18n="cmp.empty"></th></tr></thead>
+          <tbody>
+            <tr><th scope="row" data-i18n="cmp.r1"></th><td class="us" data-i18n="cmp.r1a"></td><td data-i18n="cmp.r1b"></td><td data-i18n="cmp.r1c"></td></tr>
+            <tr><th scope="row" data-i18n="cmp.r2"></th><td class="us" data-i18n="cmp.r2a"></td><td data-i18n="cmp.r2b"></td><td data-i18n="cmp.r2c"></td></tr>
+            <tr><th scope="row" data-i18n="cmp.r3"></th><td class="us" data-i18n="cmp.r3a"></td><td data-i18n="cmp.r3b"></td><td data-i18n="cmp.r3c"></td></tr>
+            <tr><th scope="row" data-i18n="cmp.r4"></th><td class="us" data-i18n="cmp.r4a"></td><td data-i18n="cmp.r4b"></td><td data-i18n="cmp.r4c"></td></tr>
+            <tr><th scope="row" data-i18n="cmp.r5"></th><td class="us" data-i18n="cmp.r5a"></td><td data-i18n="cmp.r5b"></td><td data-i18n="cmp.r5c"></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section white" id="wat-wij-kopen">
+    <div class="wrap">
+      <h2 data-i18n="types.h"></h2>
+      <p class="muted" data-i18n="types.p"></p>
+      <div class="types">
+        <div><svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#0F3B3A" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="4" width="26" height="36"/><path d="M15 11h4M25 11h4M15 19h4M25 19h4M15 27h4"/><rect x="25" y="27" width="4" height="4" fill="#F2B705" stroke="none"/><path d="M19 40v-6h6v6"/></svg><h3 data-i18n="types.1h"></h3><p data-i18n="types.1p"></p></div>
+        <div><svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#0F3B3A" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M6 40V20L22 6l16 14v20z"/><rect x="18" y="18" width="8" height="8" fill="#F2B705" stroke="none"/><path d="M18 40v-8h8v8"/></svg><h3 data-i18n="types.2h"></h3><p data-i18n="types.2p"></p></div>
+        <div><svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#0F3B3A" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 40V16h7v-6h6V4h10v6h6v6h7v24z"/><path d="M11 22h4M19 22h6M29 22h4M11 30h4M29 30h4"/><rect x="19" y="28" width="6" height="5" fill="#F2B705" stroke="none"/></svg><h3 data-i18n="types.3h"></h3><p data-i18n="types.3p"></p></div>
+        <div><svg width="44" height="44" viewBox="0 0 44 44" fill="none" stroke="#0F3B3A" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M8 40V8h28v32z"/><path d="M8 26h28M14 14h4M26 14h4M14 40v-9h16v9"/><rect x="26" y="18" width="4" height="4" fill="#F2B705" stroke="none"/></svg><h3 data-i18n="types.4h"></h3><p data-i18n="types.4p"></p></div>
+      </div>
+      <div class="band" style="margin-top:3rem">
+        <svg width="72" height="72" viewBox="0 0 48 48" aria-hidden="true"><circle cx="16" cy="24" r="9" fill="none" stroke="#0F3B3A" stroke-width="3"/><circle cx="16" cy="24" r="3" fill="#F2B705"/><path d="M25 24h18M37 24v6M42 24v4" stroke="#0F3B3A" stroke-width="3" fill="none"/></svg>
+        <div><h3 data-i18n="ten.h"></h3><p class="muted" style="margin:0" data-i18n="ten.p"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="vragen">
+    <div class="wrap split">
+      <div><h2 data-i18n="faq.h"></h2><a href="werkwijze.html#vragen" data-i18n="faq.more"></a></div>
+      <div class="faq">
+        <details open><summary data-i18n="faq.1q"></summary><div data-i18n="faq.1a"></div></details>
+        <details><summary data-i18n="faq.2q"></summary><div data-i18n="faq.2a"></div></details>
+        <details><summary data-i18n="faq.3q"></summary><div data-i18n="faq.3a"></div></details>
+        <details><summary data-i18n="faq.4q"></summary><div data-i18n="faq.4a"></div></details>
+        <details><summary data-i18n="faq.5q"></summary><div data-i18n="faq.5a"></div></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark">
+    <div class="wrap cta">
+      <h2 data-i18n="cta.h"></h2>
+      <div>
+        <p data-i18n="cta.p"></p>
+        <a class="btn btn-primary btn-lg" href="verkopen.html" data-i18n="cta.btn"></a>
+        <p class="small muted" style="margin-top:1rem"><a href="tel:+31201234567" data-i18n="cta.call"></a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div data-footer></div>
+<script src="assets/site.js"></script>
+</body>
+</html>

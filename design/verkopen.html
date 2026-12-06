@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bod aanvragen | Huurbaken</title>
+<meta name="description" content="Huurbaken koopt verhuurde woningen en panden rechtstreeks van eigenaren. De huurder blijft. Vrijblijvend bod binnen vijf werkdagen.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-title="sell.title">
+<div data-header></div>
+<main id="main">
+  <section class="page-head" style="border:0;padding-bottom:1.5rem">
+    <div class="wrap">
+      <h1 data-i18n="sell.h1"></h1>
+      <p class="lead" data-i18n="sell.lead"></p>
+    </div>
+  </section>
+  <section style="padding-bottom:6rem">
+    <div class="wrap sell-layout">
+      <form id="sell" novalidate>
+        <ol class="progress">
+          <li class="current" aria-current="step" data-i18n="sell.p1"></li>
+          <li data-i18n="sell.p2"></li>
+          <li data-i18n="sell.p3"></li>
+        </ol>
+
+        <div class="step-panel">
+          <h2 tabindex="-1" data-i18n="sell.s1h"></h2>
+          <div class="form-row">
+            <div class="field"><label for="f-pc" data-i18n="quick.pc"></label><input id="f-pc" name="pc" type="text" autocomplete="postal-code" pattern="[1-9][0-9]{3}\s?[A-Za-z]{2}" placeholder="1015 AB" required><span class="err" data-i18n="quick.err" hidden></span></div>
+            <div class="field"><label for="f-nr" data-i18n="quick.nr"></label><input id="f-nr" name="nr" type="text" required><span class="err" data-i18n="sell.req" hidden></span></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="f-street" data-i18n="sell.street"></label><input id="f-street" name="street" type="text" autocomplete="address-line1"></div>
+            <div class="field"><label for="f-city" data-i18n="sell.city"></label><input id="f-city" name="city" type="text" autocomplete="address-level2"></div>
+          </div>
+          <div class="field">
+            <label for="f-type" data-i18n="quick.type"></label>
+            <select id="f-type" name="type" required>
+              <option value="" data-i18n="quick.opt0"></option>
+              <option value="apartment" data-i18n="quick.opt1"></option>
+              <option value="house" data-i18n="quick.opt2"></option>
+              <option value="building" data-i18n="quick.opt3"></option>
+              <option value="mixed" data-i18n="quick.opt4"></option>
+            </select>
+            <span class="err" data-i18n="sell.req" hidden></span>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="f-units" data-i18n="sell.units"></label><input id="f-units" name="units" type="number" min="1" value="1"><span class="hint" data-i18n="sell.unitsHint"></span></div>
+            <div class="field"><label for="f-year" data-i18n="sell.year"></label><input id="f-year" name="year" type="number" min="1600" max="2026" placeholder="1930"><span class="hint" data-i18n="sell.yearHint"></span></div>
+          </div>
+          <div class="step-nav"><span></span><button type="button" class="btn btn-dark btn-lg" data-next data-i18n="sell.next"></button></div>
+        </div>
+
+        <div class="step-panel" hidden>
+          <h2 tabindex="-1" data-i18n="sell.s2h"></h2>
+          <fieldset>
+            <legend class="field" style="margin-bottom:.5rem;font-weight:600;font-size:var(--t-sm)" data-i18n="sell.status"></legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="status" value="full" required><span data-i18n="sell.st1"></span></label>
+              <label class="choice"><input type="radio" name="status" value="partial"><span data-i18n="sell.st2"></span></label>
+              <label class="choice"><input type="radio" name="status" value="vacant"><span data-i18n="sell.st3"></span></label>
+            </div>
+            <span class="err" data-i18n="sell.req" hidden></span>
+          </fieldset>
+          <fieldset>
+            <legend style="margin-bottom:.5rem;font-weight:600;font-size:var(--t-sm)" data-i18n="sell.sector"></legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="sector" value="social"><span data-i18n="sell.sec1"></span></label>
+              <label class="choice"><input type="radio" name="sector" value="mid"><span data-i18n="sell.sec2"></span></label>
+              <label class="choice"><input type="radio" name="sector" value="private"><span data-i18n="sell.sec3"></span></label>
+              <label class="choice"><input type="radio" name="sector" value="unknown"><span data-i18n="sell.sec4"></span></label>
+            </div>
+          </fieldset>
+          <div class="field" style="max-width:320px"><label for="f-rent" data-i18n="sell.rent"></label><input id="f-rent" name="rent" type="number" min="0" placeholder="1250"><span class="hint" data-i18n="sell.rentHint"></span></div>
+          <fieldset>
+            <legend style="margin-bottom:.5rem;font-weight:600;font-size:var(--t-sm)" data-i18n="sell.when"></legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="when" value="asap"><span data-i18n="sell.w1"></span></label>
+              <label class="choice"><input type="radio" name="when" value="6m"><span data-i18n="sell.w2"></span></label>
+              <label class="choice"><input type="radio" name="when" value="exploring"><span data-i18n="sell.w3"></span></label>
+            </div>
+          </fieldset>
+          <div class="step-nav"><button type="button" class="btn btn-ghost btn-lg" data-back data-i18n="sell.back"></button><button type="button" class="btn btn-dark btn-lg" data-next data-i18n="sell.next"></button></div>
+        </div>
+
+        <div class="step-panel" hidden>
+          <h2 tabindex="-1" data-i18n="sell.s3h"></h2>
+          <div class="field"><label for="f-name" data-i18n="sell.name"></label><input id="f-name" name="name" type="text" autocomplete="name" required><span class="err" data-i18n="sell.req" hidden></span></div>
+          <div class="form-row">
+            <div class="field"><label for="f-email" data-i18n="sell.email"></label><input id="f-email" name="email" type="email" autocomplete="email" required><span class="err" data-i18n="sell.req" hidden></span></div>
+            <div class="field"><label for="f-phone" data-i18n="sell.phone"></label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required><span class="err" data-i18n="sell.req" hidden></span></div>
+          </div>
+          <div class="field">
+            <label for="f-role" data-i18n="sell.role"></label>
+            <select id="f-role" name="role"><option value="owner" data-i18n="sell.r1"></option><option value="heir" data-i18n="sell.r2"></option><option value="adviser" data-i18n="sell.r3"></option></select>
+          </div>
+          <div class="field"><label for="f-msg" data-i18n="sell.msg"></label><textarea id="f-msg" name="message" rows="3"></textarea></div>
+          <div class="check-wrap">
+            <label class="check"><input type="checkbox" name="consent" required><span data-i18n="sell.consent"></span></label>
+            <span class="err" data-i18n="sell.req" hidden></span>
+          </div>
+          <input type="text" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+          <div class="step-nav"><button type="button" class="btn btn-ghost btn-lg" data-back data-i18n="sell.back"></button><button type="submit" class="btn btn-primary btn-lg" data-i18n="sell.submit"></button></div>
+          <p class="privacy-note" data-i18n="sell.privacy"></p>
+        </div>
+      </form>
+
+      <aside class="aside-card">
+        <h2 style="font-size:var(--t-lg)" data-i18n="sell.aside.h"></h2>
+        <ul>
+          <li data-i18n="sell.aside.1"></li>
+          <li data-i18n="sell.aside.2"></li>
+          <li data-i18n="sell.aside.3"></li>
+        </ul>
+        <div class="person"><div class="avatar" aria-hidden="true">SV</div><p class="small" style="margin:0" data-i18n="sell.aside.who"></p></div>
+        <p class="small" style="margin:1.25rem 0 0"><a href="tel:+31201234567">020 123 45 67</a></p>
+      </aside>
+    </div>
+  </section>
+</main>
+<div data-footer></div>
+<script src="assets/site.js"></script>
+</body>
+</html>
