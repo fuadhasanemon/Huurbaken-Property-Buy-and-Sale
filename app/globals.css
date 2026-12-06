@@ -266,3 +266,5 @@ fieldset { border: 0; padding: 0; margin: 0 0 1rem; }
 .prose h2 { font-size: var(--t-xl); margin-top: 2.5rem; }
 .prose p { color: var(--inkt); }
 .foot-grid .foot-h { font: 600 var(--t-sm)/1.2 var(--f-body); color: var(--kalk); margin-bottom: 1rem; letter-spacing: 0; }
+@media (max-width: 640px) { .compare { min-width: 600px; } }
+.table-scroll:focus-visible { outline-offset: 2px; }
